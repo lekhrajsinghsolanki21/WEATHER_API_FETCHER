@@ -1,8 +1,6 @@
-Sure, Lekhraj! Here's a **very simple and clean README** for your Weather API Fetcher project:
 
----
 
-# 🌦️ Weather API Fetcher
+> Weather API Fetcher <
 
 ## 📌 What It Does  
 This script shows the current weather for any city using the OpenWeatherMap API. It also saves your search history.
@@ -34,6 +32,3 @@ This script shows the current weather for any city using the OpenWeatherMap API.
 - `weather_fetcher.py` – main script  
 - `weather_history.json` – saved history  
 
----
-
-Let me know if you want to add instructions for Windows or make it even shorter!
